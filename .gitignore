@@ -1,0 +1,6 @@
+mixture.json
+*.bin
+*.idx
+__pycache__/
+*.pyc
+.DS_Store
